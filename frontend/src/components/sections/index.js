@@ -1,0 +1,9 @@
+export { Hero } from './Hero';
+export { Marquee } from './Marquee';
+export { Categories } from './Categories';
+export { Trending } from './Trending';
+export { FlashSale } from './FlashSale';
+export { Bridal } from './Bridal';
+export { Reviews } from './Reviews';
+export { Instagram } from './Instagram';
+export { Newsletter } from './Newsletter';
